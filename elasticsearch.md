@@ -5,3 +5,8 @@
 
 [](それで上手く検索できるかやってみる)
 [](やり方わからないので普通のelasticseachで数個テスト)
+
+elasticsearchのインストール  
+[起動](https://qiita.com/Hitoshi5858/items/02a8e231cb346e5efbf9)  
+[動作確認](https://qiita.com/Esfahan/items/963225cd2d2b6b219c05)
+[情報の確認](https://blog.kozakana.net/2019/10/elasticsearch-confirmation-commands/)
