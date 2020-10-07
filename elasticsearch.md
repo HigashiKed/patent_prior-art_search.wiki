@@ -1,5 +1,7 @@
 [](Elasticsearchに関するメモ,手順書)
 
-- 過去の特許データが膨大にあるので、aws elasticsearchを利用
+- 既存特許データをelasticsearchにinsertする(bulk_insert)
+- データが膨大にあるので、aws elasticsearchを利用
 
+[](それで上手く検索できるかやってみる)
 [](やり方わからないので普通のelasticseachで数個テスト)
