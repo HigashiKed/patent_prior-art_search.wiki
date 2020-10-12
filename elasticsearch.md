@@ -15,3 +15,6 @@ elasticsearchのインストール
 
 - index削除  
 `curl -XDELETE localhost:9200/us?pretty=true`
+
+- indexに入っているデータ数  
+`curl localhost:9200/us/_count`
