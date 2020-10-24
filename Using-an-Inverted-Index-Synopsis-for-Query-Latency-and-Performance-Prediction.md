@@ -1,0 +1,2 @@
+[[Using an Inverted Index Synopsis for Query Latency and Performance Prediction | https://dl.acm.org/doi/10.1145/3389795]]  
+https://dl-acm-org.remote.library.osaka-u.ac.jp:8443/doi/pdf/10.1145/3389795  
