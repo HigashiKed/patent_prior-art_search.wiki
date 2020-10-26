@@ -13,4 +13,9 @@ iDFを使用するかわりにクエリのTFを使用
 <a href="https://www.codecogs.com/eqnedit.php?latex=SCQ&space;=&space;\sum&space;_{t\in&space;Q}&space;(1&plus;\ln({f_{c,t}}))\times\ln(1&plus;\frac{N}{f_t}{})" target="_blank"><img src="https://latex.codecogs.com/gif.latex?SCQ&space;=&space;\sum&space;_{t\in&space;Q}&space;(1&plus;\ln({f_{c,t}}))\times\ln(1&plus;\frac{N}{f_t}{})" title="SCQ = \sum _{t\in Q} (1+\ln({f_{c,t}}))\times\ln(1+\frac{N}{f_t}{})" /></a>
 
 - NSCQ  
-<a href="https://www.codecogs.com/eqnedit.php?latex=NSCQ&space;=&space;\frac{SCQ}{|Q|_{t\in&space;Q}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?NSCQ&space;=&space;\frac{SCQ}{|Q|_{t\in&space;Q}}" title="NSCQ = \frac{SCQ}{|Q|_{t\in Q}}" /></a>
+<a href="https://www.codecogs.com/eqnedit.php?latex=NSCQ&space;=&space;\frac{SCQ}{|Q|_{t\in&space;Q}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?NSCQ&space;=&space;\frac{SCQ}{|Q|_{t\in&space;Q}}" title="NSCQ = \frac{SCQ}{|Q|_{t\in Q}}" /></a>  
+
+
+**AvIDFやAvITFはnDCGとの相関低い**  
+**SCQ,NSCQはTF,IDFを利用していて、nDCGとの相関が高い.**  
+**→tf,idfを用いて評価する = SCQで**
