@@ -23,6 +23,9 @@ elasticsearchのインストール
 `_body = {
        "query": { "match_all": {} }
     }`
+
+- [[去年のmapping|去年のmapping]]  
+
 - TFiDF取得
 
 
