@@ -19,3 +19,5 @@ iDFを使用するかわりにクエリのTFを使用
 **AvIDFやAvITFはnDCGとの相関低い**  
 **SCQ,NSCQはTF,IDFを利用していて、nDCGとの相関が高い.**  
 **→tf,idfを用いて評価する = SCQで**
+
+https://lucene.apache.org/core/4_0_0/core/org/apache/lucene/search/similarities/TFIDFSimilarity.html
