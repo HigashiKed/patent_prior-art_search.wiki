@@ -20,3 +20,6 @@ elasticsearchのインストール
 `curl localhost:9200/us/_count`
 
 - TFiDF取得
+
+
+全文検索クエリを利用する場合、検索対象とするフィールドのデータ型が text 型でなければならないことに注意してください。今回のインデックスでは description フィールドを text 型として定義しているので、description フィールドに対して検索をかけていきます。
