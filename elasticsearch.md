@@ -19,6 +19,10 @@ elasticsearchのインストール
 - indexに入っているデータ数取得  
 `curl localhost:9200/us/_count`
 
+- 全部ヒット
+`_body = {
+       "query": { "match_all": {} }
+    }`
 - TFiDF取得
 
 
