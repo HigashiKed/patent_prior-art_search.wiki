@@ -18,3 +18,5 @@ elasticsearchのインストール
 
 - indexに入っているデータ数取得  
 `curl localhost:9200/us/_count`
+
+- TFiDF取得
