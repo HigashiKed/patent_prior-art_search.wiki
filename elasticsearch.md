@@ -11,7 +11,8 @@ elasticsearchのインストール
 [動作確認](https://qiita.com/Esfahan/items/963225cd2d2b6b219c05)  
 [情報の確認](https://blog.kozakana.net/2019/10/elasticsearch-confirmation-commands/)
 - mapping取得  
-`curl http://localhost:9200/us/_search?pretty -H "Content-type: application/json" -d '{"size":1}'`
+`curl http://localhost:9200/us/_search?pretty -H "Content-type: application/json" -d '{"size":1}'`  
+`curl http://localhost:9200/clef/_mapping?pretty`
 
 - index削除  
 `curl -XDELETE localhost:9200/us?pretty=true`
