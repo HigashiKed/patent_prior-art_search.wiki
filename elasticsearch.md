@@ -13,7 +13,7 @@ elasticsearchのインストール
 - mapping取得  
 `curl http://localhost:9200/clef_patent/_search?pretty -H "Content-type: application/json" -d '{"size":1}'`  
 `curl http://localhost:9200/clef_patent/_mapping?pretty` 
--　カウント 
+- カウント 
 `curl http://localhost:9200/clef_patent/_count`   
 
 - index削除  
