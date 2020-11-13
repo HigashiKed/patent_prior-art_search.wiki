@@ -7,6 +7,7 @@
 - [[手法の比較|手法の比較]]
 # 手順記録
 - [[elasticsearch|elasticsearch]]
+- [[trec_eval|trec_eval]]
 - [[検索スコアとnDCGの相関性|検索スコアとnDCGの相関性]]
 - [[キーワード抽出|キーワード抽出]]
 
