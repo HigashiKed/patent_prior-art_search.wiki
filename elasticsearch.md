@@ -13,14 +13,16 @@ elasticsearchのインストール
 - mapping取得  
 `curl http://localhost:9200/clef_patent/_search?pretty -H "Content-type: application/json" -d '{"size":1}'`  
 `curl http://localhost:9200/clef_patent/_mapping?pretty` 
-- カウント 
-`curl http://localhost:9200/clef_patent/_count`   
-
+  
 - index削除  
 `curl -XDELETE localhost:9200/us?pretty=true`
 
 - indexに入っているデータ数取得  
 `curl localhost:9200/us/_count`
+
+
+- 任意のidの存在検索  
+`curl -XGET "http://localhost:9200/clef_patent/_doc/EP-0693365-A3/_source?pretty=true`  
 
 - 全部ヒット
 `_body = {
