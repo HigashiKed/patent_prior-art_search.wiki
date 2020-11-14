@@ -22,7 +22,7 @@ elasticsearchのインストール
 
 
 - 任意のidの存在検索  
-`curl -XGET "http://localhost:9200/clef_patent/_doc/EP-0693365-A3/_source?pretty=true`  
+`curl -XGET "http://localhost:9200/clef_patent/_doc/EP-0693365-A3/_source?pretty=true"`  
 
 - 全部ヒット
 `_body = {
