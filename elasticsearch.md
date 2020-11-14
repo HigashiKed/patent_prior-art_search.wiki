@@ -39,3 +39,6 @@ https://www.elastic.co/guide/en/elasticsearch/reference/current/search-explain.h
 https://blog.chocolapod.net/momokan/entry/114  
 
 https://dev.classmethod.jp/articles/es-02/#toc-2
+
+- bulkでまとめてid指定削除　　
+https://living-sun.com/ja/python/699543-elasticsearch-python-api-delete-documents-by-query-python-elasticsearch-pyes-pyelasticsearch.html
